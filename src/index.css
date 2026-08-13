@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #121212;
+  --color-ink-soft: #1c1c1a;
+  --color-paper: #eae6dc;
+  --color-paper-dim: #ddd7c8;
+  --color-indigo: #2e3e5c;
+  --color-indigo-light: #4c6089;
+  --color-gold: #b08d57;
+  --color-hanko: #7a2620;
+  --color-hanko-bright: #9c3128;
+  --color-stone: #8b8579;
+  --color-stone-dark: #56524a;
+
+  --font-display: "Arial Narrow", "Helvetica Neue Condensed", "Oswald", Impact, sans-serif;
+  --font-body: Georgia, "Noto Serif", "Times New Roman", serif;
+  --font-utility: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  img {
+    display: block;
+    max-width: 100%;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    font-family: var(--font-utility);
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+  }
+  .body-copy {
+    font-size: 1.05rem;
+    max-width: 46ch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

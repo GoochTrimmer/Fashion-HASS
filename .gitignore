@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+# raw source intake (duplicated zips / working files, not part of the site)
+assets
+
+.DS_Store
+npm-debug.log*
